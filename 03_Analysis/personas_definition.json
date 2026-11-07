@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "project": "HireSmart for TalentBridge Technologies",
+    "task": "Task 2 - Candidate & Employee Research",
+    "version": "1.0",
+    "generated_by": "Candidate & Employee Experience Working Group",
+    "empirical_basis": "Derived from 820 survey respondents (Data Set 3) and 250 qualitative feedback logs (Data Set 4)"
+  },
+  "personas": [
+    {
+      "id": "PER-01",
+      "name": "Maya Lin",
+      "tagline": "The Ghosted High-Impact Senior Engineer",
+      "archetype": "High-Value Candidate / Finalist Drop-off",
+      "demographics": {
+        "age": 29,
+        "experience_years": 6,
+        "target_role": "Senior Backend Software Engineer",
+        "department": "Engineering",
+        "sourcing_channel": "Job Portals (Indeed) / LinkedIn Recruiter",
+        "outcome": "Offer Declined (Accepted Competitor Offer)"
+      },
+      "psychographic_profile": {
+        "motivations": [
+          "Autonomy to design distributed backend systems",
+          "Fast-paced, transparent engineering culture",
+          "Competitive market compensation and equity"
+        ],
+        "expectations": [
+          "Prompt feedback within 48 hours of each interview stage",
+          "Technical interview aligned with the actual production codebase",
+          "Efficient offer generation and clear total rewards package"
+        ]
+      },
+      "pain_points": [
+        "Waited 18 days after initial application before receiving a screening email due to the 16.5-day screening bottleneck",
+        "Job description listed generic Python/React requirements, but technical interview tested low-level distributed systems concurrency",
+        "Waited 21 days for executive offer approval after passing 3 technical rounds",
+        "Accepted a competing offer with a 10-day turnaround while TalentBridge was still processing internal approvals"
+      ],
+      "metrics_profile": {
+        "jd_clarity_score": 2.8,
+        "screening_speed_score": 2.1,
+        "interview_experience_score": 3.7,
+        "feedback_timeliness_score": 1.8,
+        "offer_transparency_score": 2.3,
+        "candidate_nps_rating": 2,
+        "nps_segment": "Detractor"
+      },
+      "verbatim_quote": "The engineering team who interviewed me was sharp and respectful, but waiting 52 days for an offer letter while being left in total silence for weeks is unacceptable. A competitor gave me an offer in 10 days.",
+      "targeted_interventions": [
+        "Deploy automated AI resume triage to reduce initial screening from 16.5 days to < 48 hours",
+        "Establish calibrated job description rubrics signed off by engineering hiring managers",
+        "Enforce a 72-hour executive offer approval SLA"
+      ]
+    },
+    {
+      "id": "PER-02",
+      "name": "Marcus Vance",
+      "tagline": "The Disillusioned Early-Exit Specialist",
+      "archetype": "New-Joiner / 90-Day Early Exit Churn",
+      "demographics": {
+        "age": 26,
+        "experience_years": 3,
+        "target_role": "Product Data Analyst",
+        "department": "Product Analytics",
+        "sourcing_channel": "Job Portals (Indeed/Monster)",
+        "outcome": "Resigned on Day 42 (90-Day Early Exit)"
+      },
+      "psychographic_profile": {
+        "motivations": [
+          "Applying advanced statistical models to drive feature decisions",
+          "Mentorship from experienced senior data leaders",
+          "Structured career path and technical growth"
+        ],
+        "expectations": [
+          "Workstation, IDE, and cloud database access ready on Day 1",
+          "Dedicated peer onboarding buddy for the first 30 days",
+          "Daily work matching the advertised job description"
+        ]
+      },
+      "pain_points": [
+        "Job description promised strategic experimentation and predictive modeling, but daily reality was manual spreadsheet data cleaning",
+        "Laptop did not arrive until Day 8; IT credentials and database permissions took an additional 5 business days",
+        "Hiring manager was on planned PTO during his first week; no onboarding schedule was prepared",
+        "Zero formal onboarding curriculum or peer buddy; questions were treated as an imposition"
+      ],
+      "metrics_profile": {
+        "jd_clarity_score": 2.2,
+        "screening_speed_score": 2.4,
+        "interview_experience_score": 3.4,
+        "feedback_timeliness_score": 2.5,
+        "offer_transparency_score": 3.1,
+        "onboarding_score": 2.1,
+        "candidate_nps_rating": 1,
+        "nps_segment": "Detractor"
+      },
+      "verbatim_quote": "On paper, TalentBridge looked fantastic. In reality, my first two weeks were spent begging for software access while my manager was away. The job wasn't what was sold to me in the interview.",
+      "targeted_interventions": [
+        "Pre-boarding Day -7 hardware and IT provisioning checklist",
+        "Mandatory 30-Day 'Onboarding Buddy' program with structured milestone check-ins at Days 14, 30, and 60",
+        "Role alignment audit between hiring managers and recruiter intake to eliminate JD scope distortion"
+      ]
+    },
+    {
+      "id": "PER-03",
+      "name": "Priya Sharma",
+      "tagline": "The Overburdened Talent Acquisition Lead",
+      "archetype": "Internal Stakeholder / Recruiter Overload",
+      "demographics": {
+        "age": 33,
+        "experience_years": 7,
+        "target_role": "Senior Technical Recruiter",
+        "department": "Human Resources / Talent Acquisition",
+        "workload": "42 Active Requisitions, ~4,100 Inbound Applications/Month",
+        "outcome": "Severe Operational Burnout / Pipeline Paralysis"
+      },
+      "psychographic_profile": {
+        "motivations": [
+          "Connecting high-caliber talent with fulfilling career opportunities",
+          "Building strong advisory partnerships with engineering directors",
+          "Delivering a world-class candidate experience"
+        ],
+        "expectations": [
+          "Reasonable requisition volume (industry standard: 20-25 active reqs)",
+          "Automated tooling to filter unqualified volume from job portals",
+          "Timely interview feedback and scorecard submission from hiring managers"
+        ]
+      },
+      "pain_points": [
+        "Overloaded with 42 open requisitions; spends over 20 hours per week manually triaging non-standardized resumes at 4.5 apps/hour",
+        "Lacks automated tools to batch-update candidates, leading to unintended candidate ghosting and hostile reviews",
+        "Hiring managers take 7 to 10 days to review candidate shortlists and often shift requirement criteria mid-funnel",
+        "Pressured by leadership to shorten time-to-hire while carrying double the sustainable capacity load"
+      ],
+      "metrics_profile": {
+        "active_requisitions": 42,
+        "screening_hours_per_week": 21.2,
+        "avg_time_to_hire_days": 56.5,
+        "offer_acceptance_rate_pct": 56.3,
+        "severity_ranking": "Critical (100%)",
+        "recruiter_sentiment": "Exhausted / Constrained"
+      },
+      "verbatim_quote": "I want to give every candidate thoughtful, timely feedback, but I am managing 42 requisitions and spending 20 hours a week manually vetting resumes on job portals. The system is designed to fail us.",
+      "targeted_interventions": [
+        "Implement a hard capacity ceiling of 25 active requisitions per recruiter",
+        "Deploy automated AI screening to eliminate 70% of manual resume review time",
+        "Enforce hiring manager feedback SLA (scorecard submission within 24 hours of interview)"
+      ]
+    }
+  ]
+}
