@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "project": "HireSmart for TalentBridge Technologies",
+    "deliverable": "End-to-End Hiring and Onboarding Journey Map",
+    "version": "1.0",
+    "date": "November 2026",
+    "benchmark_comparison": "Task 1 48.0-Day Baseline vs Industry Best Practice (<30 Days)"
+  },
+  "journey_stages": [
+    {
+      "stage_id": "STG-01",
+      "stage_name": "Sourcing & Application",
+      "lifecycle_phase": "Attraction & Ingestion",
+      "typical_duration_days": 1.5,
+      "candidate_goal": "Discover an aligned career opportunity, understand role requirements, and submit application frictionlessly.",
+      "internal_goal": "Attract high-caliber talent pools, maximize sourcing channel diversity, and minimize unqualified pipeline noise.",
+      "sentiment_valence": 2,
+      "sentiment_label": "Cautiously Optimistic",
+      "touchpoints": [
+        "LinkedIn Job Post",
+        "Indeed/Monster Portal",
+        "Employee Referral Link",
+        "Careers Portal Application Form"
+      ],
+      "pain_points": [
+        "Vague, outdated job descriptions that fail to reflect actual daily tech stack requirements",
+        "Absence of published salary ranges causing compensation misalignment later in the funnel",
+        "Clunky mobile application experience on third-party job boards"
+      ],
+      "drop_off_risk": "Low at application; High inbound noise (Job portals convert at only 1.9%)",
+      "telemetry_evidence": "Job Portals generate 42.8% of applications but have the highest 90-day exit rate (26.3%)",
+      "recommended_solutions": [
+        "Deploy calibrated role-intake rubrics between recruiters and hiring managers before publishing JDs",
+        "Standardize compensation bands and required vs optional skill disclosures",
+        "Prioritize employee referral channels (converts at 12.5% with only 3.3% early exit churn)"
+      ]
+    },
+    {
+      "stage_id": "STG-02",
+      "stage_name": "Resume Screening & Initial Triage",
+      "lifecycle_phase": "Evaluation & Shortlisting",
+      "typical_duration_days": 16.5,
+      "candidate_goal": "Receive prompt confirmation of qualification status and clear outline of next interview steps.",
+      "internal_goal": "Filter 1,200+ monthly applications to identify top 10-15% qualified candidate shortlist.",
+      "sentiment_valence": -4,
+      "sentiment_label": "Severe Frustration (Black Hole)",
+      "touchpoints": [
+        "Application Confirmation Auto-email",
+        "ATS Status Portal",
+        "Recruiter Outreach / Screening Call"
+      ],
+      "pain_points": [
+        "Candidates wait an average of 16.5 days in total silence (the 'Black Hole' effect)",
+        "Recruiters carry up to 42 active requisitions, reviewing resumes manually at 4.5 apps/hour",
+        "Impersonal automated rejection templates sent weeks after candidate interest has cooled",
+        "Lowest scored survey metric across candidate population (Screening Speed: 2.42/5, Feedback Timeliness: 2.28/5)"
+      ],
+      "drop_off_risk": "Critical: Top passive talent abandons TalentBridge for responsive employers",
+      "telemetry_evidence": "Screening consumes 34.4% of total cycle time (16.5 of 48.0 days); Recruiter workload r=0.87 with cycle delay",
+      "recommended_solutions": [
+        "Deploy AI-assisted semantic resume screening to automate first-pass triage and compress screening to < 48 hours",
+        "Cap recruiter allocations at 25 active requisitions to restore operational capacity",
+        "Implement automated ATS milestone tracking notifying candidates at Day 3 and Day 7"
+      ]
+    },
+    {
+      "stage_id": "STG-03",
+      "stage_name": "Technical & Behavioral Interviews",
+      "lifecycle_phase": "Assessment & Selection",
+      "typical_duration_days": 14.0,
+      "candidate_goal": "Demonstrate technical and behavioral capabilities; evaluate company culture, team dynamics, and leadership.",
+      "internal_goal": "Rigorously assess candidate competencies, cultural addition, and long-term problem-solving capability.",
+      "sentiment_valence": -1,
+      "sentiment_label": "Mixed / Scope Fatigue",
+      "touchpoints": [
+        "Technical Recruiter Phone Screen",
+        "Coding Challenge / Take-Home Assignment",
+        "Panel Video Interviews (Technical & Culture)"
+      ],
+      "pain_points": [
+        "Scope creep: candidates evaluated on tools and architectures not mentioned in the original job posting",
+        "Interview scheduling friction and calendar lags between consecutive interview rounds",
+        "Hiring managers take 7 to 10 days to submit interview evaluation scorecards",
+        "Lack of constructive, specific feedback after multi-round interview commitments"
+      ],
+      "drop_off_risk": "Moderate to High: Candidate interview fatigue and competing recruiter headhunting",
+      "telemetry_evidence": "Interview experience scores 3.26/5, but qualitative feedback reveals 47.1% critical severity regarding ghosting post-interview",
+      "recommended_solutions": [
+        "Standardize structured interview kits with scoring rubrics directly tied to job description competencies",
+        "Enforce a mandatory 24-hour SLA for hiring manager scorecard submission",
+        "Provide constructive stage feedback within 72 hours of interview completion"
+      ]
+    },
+    {
+      "stage_id": "STG-04",
+      "stage_name": "Offer Formulation & Negotiation",
+      "lifecycle_phase": "Closing & Commitment",
+      "typical_duration_days": 9.5,
+      "candidate_goal": "Review transparent total compensation, equity terms, and benefits; finalize employment agreement.",
+      "internal_goal": "Secure candidate commitment quickly at calibrated internal parity before competing offers close.",
+      "sentiment_valence": -3,
+      "sentiment_label": "High Anxiety & Impatience",
+      "touchpoints": [
+        "Verbal Offer Discussion",
+        "Executive & Finance Approval Workflow",
+        "Written Offer Letter & Benefit Breakdown"
+      ],
+      "pain_points": [
+        "Protracted executive approval chain adds 9.0 to 10.5 days of administrative delay",
+        "Plunging offer acceptance rate: collapsed from 83.3% down to 53.8% across the year",
+        "Candidates receive competing offers with rapid 48-hour expirations while TalentBridge deliberates",
+        "Survey NPS for Offer Declined cohort is -100.0 (100% Detractors)"
+      ],
+      "drop_off_risk": "Catastrophic: 46.2% of Q4 offers rejected, destroying recruiter and hiring manager interview investment",
+      "telemetry_evidence": "Negative correlation between cycle time and offer acceptance r=-1.00; 120 survey respondents cited process lag as primary reason for declining",
+      "recommended_solutions": [
+        "Implement pre-approved compensation bands allowing Talent Acquisition to extend offers within 48 hours",
+        "Empower HR Directors with delegated sign-off authority for requisitions within approved budget",
+        "Conduct competitive offer closing calls with hiring managers and peer leads"
+      ]
+    },
+    {
+      "stage_id": "STG-05",
+      "stage_name": "Pre-boarding & Day 1 Induction",
+      "lifecycle_phase": "Transition & Welcome",
+      "typical_duration_days": 14.0,
+      "candidate_goal": "Feel welcomed, receive hardware and system credentials ahead of time, and start Day 1 with clear expectations.",
+      "internal_goal": "Ensure compliance, IT hardware provisioning, workstation readiness, and team welcome coordination.",
+      "sentiment_valence": -3,
+      "sentiment_label": "Disorientation & Frustration",
+      "touchpoints": [
+        "HR Welcome Email",
+        "Hardware Courier Delivery",
+        "IT Credentials & Account Setup",
+        "Day 1 Orientation Session"
+      ],
+      "pain_points": [
+        "Hardware delivery failure: laptops frequently arrive 7 to 10 days after employee start date",
+        "IT access delays: new hires wait up to two weeks for cloud repository and tool permissions",
+        "Manager unavailability: hiring managers frequently on leave or unprepared for new joiner Day 1",
+        "Zero structured touchpoints between signed offer and start date (the 'Pre-boarding Void')"
+      ],
+      "drop_off_risk": "Moderate: Pre-start candidate reneges and early disillusionment",
+      "telemetry_evidence": "Qualitative feedback reveals 71.2% critical severity for onboarding complaints; laptop delay cited in 52 feedback records",
+      "recommended_solutions": [
+        "Institute Day -7 Hardware Dispatch SLA guaranteed by IT operations",
+        "Automate single sign-on (SSO) account provisioning triggered automatically upon offer signature",
+        "Mandatory hiring manager welcome check-in on Day 1 and formal team welcome lunch/call"
+      ]
+    },
+    {
+      "stage_id": "STG-06",
+      "stage_name": "30-90 Day Team Enablement & Integration",
+      "lifecycle_phase": "Productivity & Retention",
+      "typical_duration_days": 90.0,
+      "candidate_goal": "Understand team workflows, ramp to full technical productivity, and build strong professional connections.",
+      "internal_goal": "Accelerate time-to-productivity, achieve high new-hire engagement, and eliminate 90-day retention attrition.",
+      "sentiment_valence": -2,
+      "sentiment_label": "Vulnerability / High Churn Risk",
+      "touchpoints": [
+        "30-60-90 Day Milestone Plan",
+        "Peer Onboarding Buddy Sessions",
+        "First Performance Review & Role Calibration"
+      ],
+      "pain_points": [
+        "Sink-or-swim onboarding culture with undocumented legacy systems and sparse training",
+        "Job mismatch: daily tasks deviate significantly from advertised JD expectations",
+        "No assigned peer buddy, leaving new hires feeling isolated and hesitant to ask questions",
+        "Severe early exit rate: 19.6% overall (76 hires lost in <90 days, costing >$1.4M annually)"
+      ],
+      "drop_off_risk": "Critical: 19.6% of all hires quit or are terminated within 90 days; peaks at 26.3% for job board hires",
+      "telemetry_evidence": "Onboarding satisfaction is 4.25/5 for retained hires vs 2.18/5 for early exits—a 2.07-point gap proving onboarding is decisive for retention",
+      "recommended_solutions": [
+        "Implement a formal 30-Day Onboarding Buddy program with structured enablement guidelines",
+        "Mandatory 30-day role calibration review between employee, manager, and HR to realign expectations",
+        "Tie hiring manager performance metrics to new-hire 90-day retention"
+      ]
+    }
+  ]
+}
